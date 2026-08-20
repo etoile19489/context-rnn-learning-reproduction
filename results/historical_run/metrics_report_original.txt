@@ -1,0 +1,48 @@
+======================================================================
+       ContextRNN Continual Learning - Training Summary Report
+======================================================================
+
+Task Order: DelayPro → DelayAnti → MemoryPro → MemoryAnti → DMPro → DMAnti
+Timestamp: 20260413_211237
+
+----------------------------------------------------------------------
+Per-Task Performance:
+----------------------------------------------------------------------
+Task            Acc (Simple)    Acc (Strict)    Forget %
+----------------------------------------------------------------------
+DelayPro                 0.0%           0.0%         100.0%
+DelayAnti               23.5%           0.0%          76.5%
+MemoryPro                9.5%           0.0%          38.7%
+MemoryAnti              13.0%           0.0%          77.0%
+DMPro                    0.0%           0.0%         100.0%
+DMAnti                  92.5%           0.0%           6.6%
+----------------------------------------------------------------------
+Average                 23.1%           0.0%          66.5%
+
+----------------------------------------------------------------------
+Learning Speed (Batches to 80% Accuracy):
+----------------------------------------------------------------------
+  DelayPro                    9 batches
+  DelayAnti                 199 batches
+  MemoryPro                 599 batches
+  MemoryAnti                599 batches
+  DMPro                     449 batches
+  DMAnti                    549 batches
+
+----------------------------------------------------------------------
+Forward Transfer (Accuracy Improvement Over Training):
+----------------------------------------------------------------------
+  DelayPro              -100.0%
+  DelayAnti              +23.5%
+  MemoryPro               +9.0%
+  MemoryAnti              -1.0%
+  DMPro                  -14.5%
+  DMAnti                 +86.5%
+
+======================================================================
+Summary Statistics:
+======================================================================
+  Average Accuracy (Simple):        23.1%
+  Average Accuracy (Strict):        0.0%
+  Average Forgetting:               66.5%
+  Total Tasks:                      6

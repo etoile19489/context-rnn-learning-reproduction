@@ -1,0 +1,29 @@
+{
+  "task_order": [
+    "DelayPro",
+    "DelayAnti",
+    "MemoryPro",
+    "MemoryAnti",
+    "DMPro",
+    "DMAnti"
+  ],
+  "n_batches_per_task": 100,
+  "batch_size": 32,
+  "Nz": 12,
+  "rank": 3,
+  "n_hid": 256,
+  "lr": 0.001,
+  "lr_decay": 0.5,
+  "weight_decay": 0.00001,
+  "alpha": 0.1,
+  "sigma_r": 0.05,
+  "eta_stats": 0.9,
+  "eta_params": 0.5,
+  "n_em_iter": 3,
+  "Nx": 8,
+  "n_test_trials": 200,
+  "eval_every": 10,
+  "seed": 42,
+  "elapsed_seconds": 4927.3,
+  "code_status": "pre-audit; context emission means were not initialized"
+}

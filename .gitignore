@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+
+# New runs can be large; keep only the curated historical example.
+results/run/
+results/tmp/
+*.pkl
+*.pth

@@ -1,0 +1,6117 @@
+{
+  "task_order": [
+    "DelayPro",
+    "DelayAnti",
+    "MemoryPro",
+    "MemoryAnti",
+    "DMPro",
+    "DMAnti"
+  ],
+  "timestamp": "20260413_211237",
+  "train_loss": [
+    {
+      "batch_id": 0,
+      "global_batch": 0,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 1.3671086165679514
+    },
+    {
+      "batch_id": 1,
+      "global_batch": 1,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 1.4055070061225536
+    },
+    {
+      "batch_id": 2,
+      "global_batch": 2,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 1.3705958326848333
+    },
+    {
+      "batch_id": 3,
+      "global_batch": 3,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 1.3879018466662592
+    },
+    {
+      "batch_id": 4,
+      "global_batch": 4,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 1.3233624769433892
+    },
+    {
+      "batch_id": 5,
+      "global_batch": 5,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 1.3030694540840884
+    },
+    {
+      "batch_id": 6,
+      "global_batch": 6,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 1.2955305559668124
+    },
+    {
+      "batch_id": 7,
+      "global_batch": 7,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 1.2436705955077798
+    },
+    {
+      "batch_id": 8,
+      "global_batch": 8,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 1.2168062464165073
+    },
+    {
+      "batch_id": 9,
+      "global_batch": 9,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 1.2788683445510611
+    },
+    {
+      "batch_id": 10,
+      "global_batch": 10,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 1.26701625831984
+    },
+    {
+      "batch_id": 11,
+      "global_batch": 11,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 1.137138623044577
+    },
+    {
+      "batch_id": 12,
+      "global_batch": 12,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 1.1920568882087061
+    },
+    {
+      "batch_id": 13,
+      "global_batch": 13,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 1.1360002128546034
+    },
+    {
+      "batch_id": 14,
+      "global_batch": 14,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 1.1183113001140264
+    },
+    {
+      "batch_id": 15,
+      "global_batch": 15,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 1.0744302049269052
+    },
+    {
+      "batch_id": 16,
+      "global_batch": 16,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 1.003623488427864
+    },
+    {
+      "batch_id": 17,
+      "global_batch": 17,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 1.036770705155811
+    },
+    {
+      "batch_id": 18,
+      "global_batch": 18,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 1.0141954802728264
+    },
+    {
+      "batch_id": 19,
+      "global_batch": 19,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 1.0514841457900008
+    },
+    {
+      "batch_id": 20,
+      "global_batch": 20,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.917756339813617
+    },
+    {
+      "batch_id": 21,
+      "global_batch": 21,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.9285499847631784
+    },
+    {
+      "batch_id": 22,
+      "global_batch": 22,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.8894716625733476
+    },
+    {
+      "batch_id": 23,
+      "global_batch": 23,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.8001356937431758
+    },
+    {
+      "batch_id": 24,
+      "global_batch": 24,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.8181426363508966
+    },
+    {
+      "batch_id": 25,
+      "global_batch": 25,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.7805083530539634
+    },
+    {
+      "batch_id": 26,
+      "global_batch": 26,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.7081964994993785
+    },
+    {
+      "batch_id": 27,
+      "global_batch": 27,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.6864543504149414
+    },
+    {
+      "batch_id": 28,
+      "global_batch": 28,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.682687789122284
+    },
+    {
+      "batch_id": 29,
+      "global_batch": 29,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.6226755098722856
+    },
+    {
+      "batch_id": 30,
+      "global_batch": 30,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.5562019013410973
+    },
+    {
+      "batch_id": 31,
+      "global_batch": 31,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.5256249765546017
+    },
+    {
+      "batch_id": 32,
+      "global_batch": 32,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.4679889927165547
+    },
+    {
+      "batch_id": 33,
+      "global_batch": 33,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.4893117648637799
+    },
+    {
+      "batch_id": 34,
+      "global_batch": 34,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.41389598867173705
+    },
+    {
+      "batch_id": 35,
+      "global_batch": 35,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.38693108707529944
+    },
+    {
+      "batch_id": 36,
+      "global_batch": 36,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.3876475276987338
+    },
+    {
+      "batch_id": 37,
+      "global_batch": 37,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.3710608774443324
+    },
+    {
+      "batch_id": 38,
+      "global_batch": 38,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.37884018467205716
+    },
+    {
+      "batch_id": 39,
+      "global_batch": 39,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.3911706024326912
+    },
+    {
+      "batch_id": 40,
+      "global_batch": 40,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.38320750351726895
+    },
+    {
+      "batch_id": 41,
+      "global_batch": 41,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.3485803741073126
+    },
+    {
+      "batch_id": 42,
+      "global_batch": 42,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.3322716893891501
+    },
+    {
+      "batch_id": 43,
+      "global_batch": 43,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.3108599135209349
+    },
+    {
+      "batch_id": 44,
+      "global_batch": 44,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.28146061670285716
+    },
+    {
+      "batch_id": 45,
+      "global_batch": 45,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.267555281504139
+    },
+    {
+      "batch_id": 46,
+      "global_batch": 46,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.2623726686141392
+    },
+    {
+      "batch_id": 47,
+      "global_batch": 47,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.24336056759112273
+    },
+    {
+      "batch_id": 48,
+      "global_batch": 48,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.2563419712876635
+    },
+    {
+      "batch_id": 49,
+      "global_batch": 49,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.24319186810209414
+    },
+    {
+      "batch_id": 50,
+      "global_batch": 50,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.23249313623294132
+    },
+    {
+      "batch_id": 51,
+      "global_batch": 51,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.23205064936017294
+    },
+    {
+      "batch_id": 52,
+      "global_batch": 52,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.21242844564324853
+    },
+    {
+      "batch_id": 53,
+      "global_batch": 53,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.21530781031357438
+    },
+    {
+      "batch_id": 54,
+      "global_batch": 54,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.20173520145344245
+    },
+    {
+      "batch_id": 55,
+      "global_batch": 55,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.19493915687513122
+    },
+    {
+      "batch_id": 56,
+      "global_batch": 56,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.18357248134628035
+    },
+    {
+      "batch_id": 57,
+      "global_batch": 57,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.18784522731336611
+    },
+    {
+      "batch_id": 58,
+      "global_batch": 58,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.18362260260901947
+    },
+    {
+      "batch_id": 59,
+      "global_batch": 59,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.17442444472487606
+    },
+    {
+      "batch_id": 60,
+      "global_batch": 60,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.17043788746211933
+    },
+    {
+      "batch_id": 61,
+      "global_batch": 61,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.16302151384344998
+    },
+    {
+      "batch_id": 62,
+      "global_batch": 62,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.1790962235921454
+    },
+    {
+      "batch_id": 63,
+      "global_batch": 63,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.16021035060806332
+    },
+    {
+      "batch_id": 64,
+      "global_batch": 64,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.16485417976020644
+    },
+    {
+      "batch_id": 65,
+      "global_batch": 65,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.14952310887298134
+    },
+    {
+      "batch_id": 66,
+      "global_batch": 66,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.1654581794575733
+    },
+    {
+      "batch_id": 67,
+      "global_batch": 67,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.15974170755556552
+    },
+    {
+      "batch_id": 68,
+      "global_batch": 68,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.16256534134583028
+    },
+    {
+      "batch_id": 69,
+      "global_batch": 69,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.14324617187684757
+    },
+    {
+      "batch_id": 70,
+      "global_batch": 70,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.16934689306833117
+    },
+    {
+      "batch_id": 71,
+      "global_batch": 71,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.16816805085711184
+    },
+    {
+      "batch_id": 72,
+      "global_batch": 72,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.16884627056485763
+    },
+    {
+      "batch_id": 73,
+      "global_batch": 73,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.17227697067444508
+    },
+    {
+      "batch_id": 74,
+      "global_batch": 74,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.157493141564871
+    },
+    {
+      "batch_id": 75,
+      "global_batch": 75,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.16304479323830953
+    },
+    {
+      "batch_id": 76,
+      "global_batch": 76,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.1584842756577062
+    },
+    {
+      "batch_id": 77,
+      "global_batch": 77,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.1710026896525651
+    },
+    {
+      "batch_id": 78,
+      "global_batch": 78,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.17500865255915507
+    },
+    {
+      "batch_id": 79,
+      "global_batch": 79,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.1541360420863337
+    },
+    {
+      "batch_id": 80,
+      "global_batch": 80,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.15043657470446276
+    },
+    {
+      "batch_id": 81,
+      "global_batch": 81,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.1650483444059896
+    },
+    {
+      "batch_id": 82,
+      "global_batch": 82,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.15020757122419864
+    },
+    {
+      "batch_id": 83,
+      "global_batch": 83,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.1567474390727992
+    },
+    {
+      "batch_id": 84,
+      "global_batch": 84,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.16526729641754317
+    },
+    {
+      "batch_id": 85,
+      "global_batch": 85,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.15616050664015518
+    },
+    {
+      "batch_id": 86,
+      "global_batch": 86,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.13932695417841656
+    },
+    {
+      "batch_id": 87,
+      "global_batch": 87,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.14855586926325182
+    },
+    {
+      "batch_id": 88,
+      "global_batch": 88,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.16654165102723625
+    },
+    {
+      "batch_id": 89,
+      "global_batch": 89,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.13963782948131243
+    },
+    {
+      "batch_id": 90,
+      "global_batch": 90,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.16091834143163067
+    },
+    {
+      "batch_id": 91,
+      "global_batch": 91,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.17020646543818146
+    },
+    {
+      "batch_id": 92,
+      "global_batch": 92,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.17880247763911972
+    },
+    {
+      "batch_id": 93,
+      "global_batch": 93,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.17436164775499743
+    },
+    {
+      "batch_id": 94,
+      "global_batch": 94,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.17372988433537695
+    },
+    {
+      "batch_id": 95,
+      "global_batch": 95,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.15970618045572108
+    },
+    {
+      "batch_id": 96,
+      "global_batch": 96,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.15566758301611688
+    },
+    {
+      "batch_id": 97,
+      "global_batch": 97,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.1719734404327748
+    },
+    {
+      "batch_id": 98,
+      "global_batch": 98,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.15697468563979428
+    },
+    {
+      "batch_id": 99,
+      "global_batch": 99,
+      "task_idx": 0,
+      "task_name": "DelayPro",
+      "loss": 0.14405233458643874
+    },
+    {
+      "batch_id": 0,
+      "global_batch": 100,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 2.6474850873335716
+    },
+    {
+      "batch_id": 1,
+      "global_batch": 101,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 2.6299785674183442
+    },
+    {
+      "batch_id": 2,
+      "global_batch": 102,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 2.722758690588204
+    },
+    {
+      "batch_id": 3,
+      "global_batch": 103,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 2.5326905185543303
+    },
+    {
+      "batch_id": 4,
+      "global_batch": 104,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 2.453146650123089
+    },
+    {
+      "batch_id": 5,
+      "global_batch": 105,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 2.4072662846213166
+    },
+    {
+      "batch_id": 6,
+      "global_batch": 106,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 2.4045255051301693
+    },
+    {
+      "batch_id": 7,
+      "global_batch": 107,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 2.117717639276422
+    },
+    {
+      "batch_id": 8,
+      "global_batch": 108,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 2.2261455181702505
+    },
+    {
+      "batch_id": 9,
+      "global_batch": 109,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 2.0476387141385475
+    },
+    {
+      "batch_id": 10,
+      "global_batch": 110,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 1.9074668238862984
+    },
+    {
+      "batch_id": 11,
+      "global_batch": 111,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 1.8452968458983219
+    },
+    {
+      "batch_id": 12,
+      "global_batch": 112,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 1.8000558638322683
+    },
+    {
+      "batch_id": 13,
+      "global_batch": 113,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 1.6997187926760944
+    },
+    {
+      "batch_id": 14,
+      "global_batch": 114,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 1.649331371434734
+    },
+    {
+      "batch_id": 15,
+      "global_batch": 115,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 1.637326604698382
+    },
+    {
+      "batch_id": 16,
+      "global_batch": 116,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 1.5430060436050104
+    },
+    {
+      "batch_id": 17,
+      "global_batch": 117,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 1.6207320938452097
+    },
+    {
+      "batch_id": 18,
+      "global_batch": 118,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 1.542893312306727
+    },
+    {
+      "batch_id": 19,
+      "global_batch": 119,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 1.4697913880497724
+    },
+    {
+      "batch_id": 20,
+      "global_batch": 120,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 1.383059101138195
+    },
+    {
+      "batch_id": 21,
+      "global_batch": 121,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 1.3797526425623696
+    },
+    {
+      "batch_id": 22,
+      "global_batch": 122,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 1.3711371828732708
+    },
+    {
+      "batch_id": 23,
+      "global_batch": 123,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 1.3046121359551002
+    },
+    {
+      "batch_id": 24,
+      "global_batch": 124,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 1.2807414935013575
+    },
+    {
+      "batch_id": 25,
+      "global_batch": 125,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 1.279468286904315
+    },
+    {
+      "batch_id": 26,
+      "global_batch": 126,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 1.2309398847670954
+    },
+    {
+      "batch_id": 27,
+      "global_batch": 127,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 1.2268206032940672
+    },
+    {
+      "batch_id": 28,
+      "global_batch": 128,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 1.2324797486735273
+    },
+    {
+      "batch_id": 29,
+      "global_batch": 129,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 1.1806711348823127
+    },
+    {
+      "batch_id": 30,
+      "global_batch": 130,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 1.1565210234926075
+    },
+    {
+      "batch_id": 31,
+      "global_batch": 131,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 1.1605612834968975
+    },
+    {
+      "batch_id": 32,
+      "global_batch": 132,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 1.0706692954074533
+    },
+    {
+      "batch_id": 33,
+      "global_batch": 133,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 1.0111867532195695
+    },
+    {
+      "batch_id": 34,
+      "global_batch": 134,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 1.0760660480734798
+    },
+    {
+      "batch_id": 35,
+      "global_batch": 135,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 1.0400653745427095
+    },
+    {
+      "batch_id": 36,
+      "global_batch": 136,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 1.0129100369436803
+    },
+    {
+      "batch_id": 37,
+      "global_batch": 137,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.9893926595178448
+    },
+    {
+      "batch_id": 38,
+      "global_batch": 138,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.9991431959019734
+    },
+    {
+      "batch_id": 39,
+      "global_batch": 139,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.9470079274450187
+    },
+    {
+      "batch_id": 40,
+      "global_batch": 140,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.9114913023164424
+    },
+    {
+      "batch_id": 41,
+      "global_batch": 141,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.9501516341023653
+    },
+    {
+      "batch_id": 42,
+      "global_batch": 142,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.8888876071526779
+    },
+    {
+      "batch_id": 43,
+      "global_batch": 143,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.8754705808795635
+    },
+    {
+      "batch_id": 44,
+      "global_batch": 144,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.8479287850715849
+    },
+    {
+      "batch_id": 45,
+      "global_batch": 145,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.8687020419292256
+    },
+    {
+      "batch_id": 46,
+      "global_batch": 146,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.8182576158575348
+    },
+    {
+      "batch_id": 47,
+      "global_batch": 147,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.8208398041776624
+    },
+    {
+      "batch_id": 48,
+      "global_batch": 148,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.8034295292290219
+    },
+    {
+      "batch_id": 49,
+      "global_batch": 149,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.8313787199794043
+    },
+    {
+      "batch_id": 50,
+      "global_batch": 150,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.8213064296953814
+    },
+    {
+      "batch_id": 51,
+      "global_batch": 151,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.7707842936079381
+    },
+    {
+      "batch_id": 52,
+      "global_batch": 152,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.7760178641106643
+    },
+    {
+      "batch_id": 53,
+      "global_batch": 153,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.7988579426648766
+    },
+    {
+      "batch_id": 54,
+      "global_batch": 154,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.7726057907315339
+    },
+    {
+      "batch_id": 55,
+      "global_batch": 155,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.7874463042217212
+    },
+    {
+      "batch_id": 56,
+      "global_batch": 156,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.7724932742043695
+    },
+    {
+      "batch_id": 57,
+      "global_batch": 157,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.7505121562326295
+    },
+    {
+      "batch_id": 58,
+      "global_batch": 158,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.7968148045734385
+    },
+    {
+      "batch_id": 59,
+      "global_batch": 159,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.7512472359885659
+    },
+    {
+      "batch_id": 60,
+      "global_batch": 160,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.7229710214429942
+    },
+    {
+      "batch_id": 61,
+      "global_batch": 161,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.7147332125096912
+    },
+    {
+      "batch_id": 62,
+      "global_batch": 162,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.7196392149954475
+    },
+    {
+      "batch_id": 63,
+      "global_batch": 163,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.6572130941276629
+    },
+    {
+      "batch_id": 64,
+      "global_batch": 164,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.6897822655306352
+    },
+    {
+      "batch_id": 65,
+      "global_batch": 165,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.6925644831573718
+    },
+    {
+      "batch_id": 66,
+      "global_batch": 166,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.7174973597771171
+    },
+    {
+      "batch_id": 67,
+      "global_batch": 167,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.6340140406752424
+    },
+    {
+      "batch_id": 68,
+      "global_batch": 168,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.6583870258531207
+    },
+    {
+      "batch_id": 69,
+      "global_batch": 169,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.6370344473418785
+    },
+    {
+      "batch_id": 70,
+      "global_batch": 170,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.6460406508285428
+    },
+    {
+      "batch_id": 71,
+      "global_batch": 171,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.7038718006100854
+    },
+    {
+      "batch_id": 72,
+      "global_batch": 172,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.6650864431338559
+    },
+    {
+      "batch_id": 73,
+      "global_batch": 173,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.5785750247238481
+    },
+    {
+      "batch_id": 74,
+      "global_batch": 174,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.6158760467992008
+    },
+    {
+      "batch_id": 75,
+      "global_batch": 175,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.6199240943354469
+    },
+    {
+      "batch_id": 76,
+      "global_batch": 176,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.633581116460356
+    },
+    {
+      "batch_id": 77,
+      "global_batch": 177,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.6098118818434146
+    },
+    {
+      "batch_id": 78,
+      "global_batch": 178,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.6067601784126083
+    },
+    {
+      "batch_id": 79,
+      "global_batch": 179,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.5974270032330833
+    },
+    {
+      "batch_id": 80,
+      "global_batch": 180,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.6165184572636097
+    },
+    {
+      "batch_id": 81,
+      "global_batch": 181,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.569150526887884
+    },
+    {
+      "batch_id": 82,
+      "global_batch": 182,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.5301039920368343
+    },
+    {
+      "batch_id": 83,
+      "global_batch": 183,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.555616666440479
+    },
+    {
+      "batch_id": 84,
+      "global_batch": 184,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.5422683573278371
+    },
+    {
+      "batch_id": 85,
+      "global_batch": 185,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.5290781497533028
+    },
+    {
+      "batch_id": 86,
+      "global_batch": 186,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.5593252285149595
+    },
+    {
+      "batch_id": 87,
+      "global_batch": 187,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.5389248464175617
+    },
+    {
+      "batch_id": 88,
+      "global_batch": 188,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.5558804671270186
+    },
+    {
+      "batch_id": 89,
+      "global_batch": 189,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.5290980974225364
+    },
+    {
+      "batch_id": 90,
+      "global_batch": 190,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.5116909102692513
+    },
+    {
+      "batch_id": 91,
+      "global_batch": 191,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.48269368615523367
+    },
+    {
+      "batch_id": 92,
+      "global_batch": 192,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.47780330555171024
+    },
+    {
+      "batch_id": 93,
+      "global_batch": 193,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.49567265190774606
+    },
+    {
+      "batch_id": 94,
+      "global_batch": 194,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.48622098033577915
+    },
+    {
+      "batch_id": 95,
+      "global_batch": 195,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.448039498383369
+    },
+    {
+      "batch_id": 96,
+      "global_batch": 196,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.4597943086511924
+    },
+    {
+      "batch_id": 97,
+      "global_batch": 197,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.4575852290701821
+    },
+    {
+      "batch_id": 98,
+      "global_batch": 198,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.45308501147788377
+    },
+    {
+      "batch_id": 99,
+      "global_batch": 199,
+      "task_idx": 1,
+      "task_name": "DelayAnti",
+      "loss": 0.4586093063013882
+    },
+    {
+      "batch_id": 0,
+      "global_batch": 200,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7477256783975152
+    },
+    {
+      "batch_id": 1,
+      "global_batch": 201,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.8357526400833512
+    },
+    {
+      "batch_id": 2,
+      "global_batch": 202,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.8304219341299829
+    },
+    {
+      "batch_id": 3,
+      "global_batch": 203,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.765931676210339
+    },
+    {
+      "batch_id": 4,
+      "global_batch": 204,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7626061382748409
+    },
+    {
+      "batch_id": 5,
+      "global_batch": 205,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7899466527565013
+    },
+    {
+      "batch_id": 6,
+      "global_batch": 206,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.8279790549256019
+    },
+    {
+      "batch_id": 7,
+      "global_batch": 207,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7617592414628884
+    },
+    {
+      "batch_id": 8,
+      "global_batch": 208,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7898275526206984
+    },
+    {
+      "batch_id": 9,
+      "global_batch": 209,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7482009818169857
+    },
+    {
+      "batch_id": 10,
+      "global_batch": 210,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7989200274565174
+    },
+    {
+      "batch_id": 11,
+      "global_batch": 211,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.751640785800799
+    },
+    {
+      "batch_id": 12,
+      "global_batch": 212,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7719425899127197
+    },
+    {
+      "batch_id": 13,
+      "global_batch": 213,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7746868170904575
+    },
+    {
+      "batch_id": 14,
+      "global_batch": 214,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7583928265535868
+    },
+    {
+      "batch_id": 15,
+      "global_batch": 215,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7761669221275546
+    },
+    {
+      "batch_id": 16,
+      "global_batch": 216,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7959780496183994
+    },
+    {
+      "batch_id": 17,
+      "global_batch": 217,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7390940330183285
+    },
+    {
+      "batch_id": 18,
+      "global_batch": 218,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7572963478204476
+    },
+    {
+      "batch_id": 19,
+      "global_batch": 219,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7763962408382099
+    },
+    {
+      "batch_id": 20,
+      "global_batch": 220,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.75834336023586
+    },
+    {
+      "batch_id": 21,
+      "global_batch": 221,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7946040478803812
+    },
+    {
+      "batch_id": 22,
+      "global_batch": 222,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7465463615691519
+    },
+    {
+      "batch_id": 23,
+      "global_batch": 223,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7670983929682038
+    },
+    {
+      "batch_id": 24,
+      "global_batch": 224,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7756132188387129
+    },
+    {
+      "batch_id": 25,
+      "global_batch": 225,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7681336693413624
+    },
+    {
+      "batch_id": 26,
+      "global_batch": 226,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7534736193902271
+    },
+    {
+      "batch_id": 27,
+      "global_batch": 227,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7991776012085592
+    },
+    {
+      "batch_id": 28,
+      "global_batch": 228,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7925206478643085
+    },
+    {
+      "batch_id": 29,
+      "global_batch": 229,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.8187245041705022
+    },
+    {
+      "batch_id": 30,
+      "global_batch": 230,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7747782228889157
+    },
+    {
+      "batch_id": 31,
+      "global_batch": 231,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7753077792796856
+    },
+    {
+      "batch_id": 32,
+      "global_batch": 232,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7544172020034414
+    },
+    {
+      "batch_id": 33,
+      "global_batch": 233,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7552359976128175
+    },
+    {
+      "batch_id": 34,
+      "global_batch": 234,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7918312650376789
+    },
+    {
+      "batch_id": 35,
+      "global_batch": 235,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7587981166503472
+    },
+    {
+      "batch_id": 36,
+      "global_batch": 236,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7467750684319716
+    },
+    {
+      "batch_id": 37,
+      "global_batch": 237,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7785819034744298
+    },
+    {
+      "batch_id": 38,
+      "global_batch": 238,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7659424494321726
+    },
+    {
+      "batch_id": 39,
+      "global_batch": 239,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7649975465010117
+    },
+    {
+      "batch_id": 40,
+      "global_batch": 240,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7239325756135346
+    },
+    {
+      "batch_id": 41,
+      "global_batch": 241,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7715775871601798
+    },
+    {
+      "batch_id": 42,
+      "global_batch": 242,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7407495762813247
+    },
+    {
+      "batch_id": 43,
+      "global_batch": 243,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7294911775220192
+    },
+    {
+      "batch_id": 44,
+      "global_batch": 244,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7618223797753838
+    },
+    {
+      "batch_id": 45,
+      "global_batch": 245,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7839480384708641
+    },
+    {
+      "batch_id": 46,
+      "global_batch": 246,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.736319047916604
+    },
+    {
+      "batch_id": 47,
+      "global_batch": 247,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7754247076587653
+    },
+    {
+      "batch_id": 48,
+      "global_batch": 248,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7613223201744976
+    },
+    {
+      "batch_id": 49,
+      "global_batch": 249,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7780493854565836
+    },
+    {
+      "batch_id": 50,
+      "global_batch": 250,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.739549728251522
+    },
+    {
+      "batch_id": 51,
+      "global_batch": 251,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7961071465205687
+    },
+    {
+      "batch_id": 52,
+      "global_batch": 252,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7426887842927861
+    },
+    {
+      "batch_id": 53,
+      "global_batch": 253,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7380680762407261
+    },
+    {
+      "batch_id": 54,
+      "global_batch": 254,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7794983005176563
+    },
+    {
+      "batch_id": 55,
+      "global_batch": 255,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7081836053264959
+    },
+    {
+      "batch_id": 56,
+      "global_batch": 256,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7302303588885046
+    },
+    {
+      "batch_id": 57,
+      "global_batch": 257,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7596202836397017
+    },
+    {
+      "batch_id": 58,
+      "global_batch": 258,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7238606346333469
+    },
+    {
+      "batch_id": 59,
+      "global_batch": 259,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7454205179609595
+    },
+    {
+      "batch_id": 60,
+      "global_batch": 260,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7572992945254545
+    },
+    {
+      "batch_id": 61,
+      "global_batch": 261,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7445698828985596
+    },
+    {
+      "batch_id": 62,
+      "global_batch": 262,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7474765105945063
+    },
+    {
+      "batch_id": 63,
+      "global_batch": 263,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7326592883984175
+    },
+    {
+      "batch_id": 64,
+      "global_batch": 264,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.738333845978927
+    },
+    {
+      "batch_id": 65,
+      "global_batch": 265,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7261488700438985
+    },
+    {
+      "batch_id": 66,
+      "global_batch": 266,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7768662602489104
+    },
+    {
+      "batch_id": 67,
+      "global_batch": 267,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7187577919002287
+    },
+    {
+      "batch_id": 68,
+      "global_batch": 268,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7431135712765424
+    },
+    {
+      "batch_id": 69,
+      "global_batch": 269,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7023675050529117
+    },
+    {
+      "batch_id": 70,
+      "global_batch": 270,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7475416204443146
+    },
+    {
+      "batch_id": 71,
+      "global_batch": 271,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7341448670662077
+    },
+    {
+      "batch_id": 72,
+      "global_batch": 272,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7476229718032856
+    },
+    {
+      "batch_id": 73,
+      "global_batch": 273,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7416903868584381
+    },
+    {
+      "batch_id": 74,
+      "global_batch": 274,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7319270410632135
+    },
+    {
+      "batch_id": 75,
+      "global_batch": 275,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7539348276786868
+    },
+    {
+      "batch_id": 76,
+      "global_batch": 276,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7218694414187881
+    },
+    {
+      "batch_id": 77,
+      "global_batch": 277,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7388071538775335
+    },
+    {
+      "batch_id": 78,
+      "global_batch": 278,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7420801583428509
+    },
+    {
+      "batch_id": 79,
+      "global_batch": 279,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7039706537074624
+    },
+    {
+      "batch_id": 80,
+      "global_batch": 280,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7387382471741228
+    },
+    {
+      "batch_id": 81,
+      "global_batch": 281,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7027497333643536
+    },
+    {
+      "batch_id": 82,
+      "global_batch": 282,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7331758624326197
+    },
+    {
+      "batch_id": 83,
+      "global_batch": 283,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7354431839749602
+    },
+    {
+      "batch_id": 84,
+      "global_batch": 284,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7261931054945834
+    },
+    {
+      "batch_id": 85,
+      "global_batch": 285,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7161226281149444
+    },
+    {
+      "batch_id": 86,
+      "global_batch": 286,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7015866042566162
+    },
+    {
+      "batch_id": 87,
+      "global_batch": 287,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7326271234396071
+    },
+    {
+      "batch_id": 88,
+      "global_batch": 288,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7290733626619814
+    },
+    {
+      "batch_id": 89,
+      "global_batch": 289,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7376512322914865
+    },
+    {
+      "batch_id": 90,
+      "global_batch": 290,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.727365859668145
+    },
+    {
+      "batch_id": 91,
+      "global_batch": 291,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7470148769136856
+    },
+    {
+      "batch_id": 92,
+      "global_batch": 292,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7525016973900645
+    },
+    {
+      "batch_id": 93,
+      "global_batch": 293,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7223914539817977
+    },
+    {
+      "batch_id": 94,
+      "global_batch": 294,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7105570538835246
+    },
+    {
+      "batch_id": 95,
+      "global_batch": 295,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7126480992150267
+    },
+    {
+      "batch_id": 96,
+      "global_batch": 296,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7131722081538976
+    },
+    {
+      "batch_id": 97,
+      "global_batch": 297,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7452619818160857
+    },
+    {
+      "batch_id": 98,
+      "global_batch": 298,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.7403809950001246
+    },
+    {
+      "batch_id": 99,
+      "global_batch": 299,
+      "task_idx": 2,
+      "task_name": "MemoryPro",
+      "loss": 0.734966657078389
+    },
+    {
+      "batch_id": 0,
+      "global_batch": 300,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.7182625184326329
+    },
+    {
+      "batch_id": 1,
+      "global_batch": 301,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6737338656513236
+    },
+    {
+      "batch_id": 2,
+      "global_batch": 302,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6566526960514033
+    },
+    {
+      "batch_id": 3,
+      "global_batch": 303,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6853420772265955
+    },
+    {
+      "batch_id": 4,
+      "global_batch": 304,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6971927216701179
+    },
+    {
+      "batch_id": 5,
+      "global_batch": 305,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6934989668929646
+    },
+    {
+      "batch_id": 6,
+      "global_batch": 306,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6727069106621364
+    },
+    {
+      "batch_id": 7,
+      "global_batch": 307,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6900663185384456
+    },
+    {
+      "batch_id": 8,
+      "global_batch": 308,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.706881089565832
+    },
+    {
+      "batch_id": 9,
+      "global_batch": 309,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6974352739768046
+    },
+    {
+      "batch_id": 10,
+      "global_batch": 310,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6562119361910488
+    },
+    {
+      "batch_id": 11,
+      "global_batch": 311,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6736192189310457
+    },
+    {
+      "batch_id": 12,
+      "global_batch": 312,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6498468370325525
+    },
+    {
+      "batch_id": 13,
+      "global_batch": 313,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6698596806483743
+    },
+    {
+      "batch_id": 14,
+      "global_batch": 314,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6670634266318642
+    },
+    {
+      "batch_id": 15,
+      "global_batch": 315,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6898126918420452
+    },
+    {
+      "batch_id": 16,
+      "global_batch": 316,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6820044587052212
+    },
+    {
+      "batch_id": 17,
+      "global_batch": 317,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6852454170686781
+    },
+    {
+      "batch_id": 18,
+      "global_batch": 318,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6822077284029703
+    },
+    {
+      "batch_id": 19,
+      "global_batch": 319,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6857802596211069
+    },
+    {
+      "batch_id": 20,
+      "global_batch": 320,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.7135740509827178
+    },
+    {
+      "batch_id": 21,
+      "global_batch": 321,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.7403351424500676
+    },
+    {
+      "batch_id": 22,
+      "global_batch": 322,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6801854406620427
+    },
+    {
+      "batch_id": 23,
+      "global_batch": 323,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.7056126757266301
+    },
+    {
+      "batch_id": 24,
+      "global_batch": 324,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6935683853272807
+    },
+    {
+      "batch_id": 25,
+      "global_batch": 325,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6863700808805695
+    },
+    {
+      "batch_id": 26,
+      "global_batch": 326,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6991974643129875
+    },
+    {
+      "batch_id": 27,
+      "global_batch": 327,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6740294359558044
+    },
+    {
+      "batch_id": 28,
+      "global_batch": 328,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6672047100327887
+    },
+    {
+      "batch_id": 29,
+      "global_batch": 329,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6815637203916204
+    },
+    {
+      "batch_id": 30,
+      "global_batch": 330,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6772014439450625
+    },
+    {
+      "batch_id": 31,
+      "global_batch": 331,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6432210973978552
+    },
+    {
+      "batch_id": 32,
+      "global_batch": 332,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.7026652992745819
+    },
+    {
+      "batch_id": 33,
+      "global_batch": 333,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6668825576099712
+    },
+    {
+      "batch_id": 34,
+      "global_batch": 334,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6255589274165789
+    },
+    {
+      "batch_id": 35,
+      "global_batch": 335,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6745781207564907
+    },
+    {
+      "batch_id": 36,
+      "global_batch": 336,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6784014927138142
+    },
+    {
+      "batch_id": 37,
+      "global_batch": 337,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6744392495886596
+    },
+    {
+      "batch_id": 38,
+      "global_batch": 338,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6665272474215083
+    },
+    {
+      "batch_id": 39,
+      "global_batch": 339,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6819741275228604
+    },
+    {
+      "batch_id": 40,
+      "global_batch": 340,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6469337446036485
+    },
+    {
+      "batch_id": 41,
+      "global_batch": 341,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.7006274182098317
+    },
+    {
+      "batch_id": 42,
+      "global_batch": 342,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6716821064736349
+    },
+    {
+      "batch_id": 43,
+      "global_batch": 343,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.679107634260991
+    },
+    {
+      "batch_id": 44,
+      "global_batch": 344,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6765440605703389
+    },
+    {
+      "batch_id": 45,
+      "global_batch": 345,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6708884455572366
+    },
+    {
+      "batch_id": 46,
+      "global_batch": 346,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6440706710962156
+    },
+    {
+      "batch_id": 47,
+      "global_batch": 347,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6950926645612512
+    },
+    {
+      "batch_id": 48,
+      "global_batch": 348,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.721621711113958
+    },
+    {
+      "batch_id": 49,
+      "global_batch": 349,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6830150161717445
+    },
+    {
+      "batch_id": 50,
+      "global_batch": 350,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6814035821509714
+    },
+    {
+      "batch_id": 51,
+      "global_batch": 351,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6665785036968315
+    },
+    {
+      "batch_id": 52,
+      "global_batch": 352,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6800907915733505
+    },
+    {
+      "batch_id": 53,
+      "global_batch": 353,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6555081693292129
+    },
+    {
+      "batch_id": 54,
+      "global_batch": 354,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6812542931841844
+    },
+    {
+      "batch_id": 55,
+      "global_batch": 355,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6524723773774199
+    },
+    {
+      "batch_id": 56,
+      "global_batch": 356,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6777314395768783
+    },
+    {
+      "batch_id": 57,
+      "global_batch": 357,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6702086708426168
+    },
+    {
+      "batch_id": 58,
+      "global_batch": 358,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6909007064416799
+    },
+    {
+      "batch_id": 59,
+      "global_batch": 359,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.7040964379670779
+    },
+    {
+      "batch_id": 60,
+      "global_batch": 360,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6573939335126108
+    },
+    {
+      "batch_id": 61,
+      "global_batch": 361,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6603539424313782
+    },
+    {
+      "batch_id": 62,
+      "global_batch": 362,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6801566199568791
+    },
+    {
+      "batch_id": 63,
+      "global_batch": 363,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6418993838604535
+    },
+    {
+      "batch_id": 64,
+      "global_batch": 364,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6933614047964116
+    },
+    {
+      "batch_id": 65,
+      "global_batch": 365,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6631614873371164
+    },
+    {
+      "batch_id": 66,
+      "global_batch": 366,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6877474225951826
+    },
+    {
+      "batch_id": 67,
+      "global_batch": 367,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6643619626966337
+    },
+    {
+      "batch_id": 68,
+      "global_batch": 368,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.640493527307275
+    },
+    {
+      "batch_id": 69,
+      "global_batch": 369,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6696517484690383
+    },
+    {
+      "batch_id": 70,
+      "global_batch": 370,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6738905328405218
+    },
+    {
+      "batch_id": 71,
+      "global_batch": 371,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6278427360410846
+    },
+    {
+      "batch_id": 72,
+      "global_batch": 372,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6387503052204113
+    },
+    {
+      "batch_id": 73,
+      "global_batch": 373,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6684087079971681
+    },
+    {
+      "batch_id": 74,
+      "global_batch": 374,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6444905461355348
+    },
+    {
+      "batch_id": 75,
+      "global_batch": 375,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6730218537978221
+    },
+    {
+      "batch_id": 76,
+      "global_batch": 376,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6647035280323725
+    },
+    {
+      "batch_id": 77,
+      "global_batch": 377,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6727933670360513
+    },
+    {
+      "batch_id": 78,
+      "global_batch": 378,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6307711692410939
+    },
+    {
+      "batch_id": 79,
+      "global_batch": 379,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6315056648773815
+    },
+    {
+      "batch_id": 80,
+      "global_batch": 380,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.671063115920122
+    },
+    {
+      "batch_id": 81,
+      "global_batch": 381,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6748738084271605
+    },
+    {
+      "batch_id": 82,
+      "global_batch": 382,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6226778198819078
+    },
+    {
+      "batch_id": 83,
+      "global_batch": 383,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6658929572956839
+    },
+    {
+      "batch_id": 84,
+      "global_batch": 384,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6143706036808038
+    },
+    {
+      "batch_id": 85,
+      "global_batch": 385,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6549200936891854
+    },
+    {
+      "batch_id": 86,
+      "global_batch": 386,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6270884757462472
+    },
+    {
+      "batch_id": 87,
+      "global_batch": 387,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6626895392985287
+    },
+    {
+      "batch_id": 88,
+      "global_batch": 388,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.676309564013889
+    },
+    {
+      "batch_id": 89,
+      "global_batch": 389,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6609275564555204
+    },
+    {
+      "batch_id": 90,
+      "global_batch": 390,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6597440392978043
+    },
+    {
+      "batch_id": 91,
+      "global_batch": 391,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6595032057624527
+    },
+    {
+      "batch_id": 92,
+      "global_batch": 392,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6581336818953738
+    },
+    {
+      "batch_id": 93,
+      "global_batch": 393,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6158713877169197
+    },
+    {
+      "batch_id": 94,
+      "global_batch": 394,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6352957556009509
+    },
+    {
+      "batch_id": 95,
+      "global_batch": 395,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6304668560058089
+    },
+    {
+      "batch_id": 96,
+      "global_batch": 396,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6417033845066493
+    },
+    {
+      "batch_id": 97,
+      "global_batch": 397,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6640995868503795
+    },
+    {
+      "batch_id": 98,
+      "global_batch": 398,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6362483598785327
+    },
+    {
+      "batch_id": 99,
+      "global_batch": 399,
+      "task_idx": 3,
+      "task_name": "MemoryAnti",
+      "loss": 0.6063529466881079
+    },
+    {
+      "batch_id": 0,
+      "global_batch": 400,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 1.2602698050421663
+    },
+    {
+      "batch_id": 1,
+      "global_batch": 401,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 1.448107655627949
+    },
+    {
+      "batch_id": 2,
+      "global_batch": 402,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 1.4304169579190404
+    },
+    {
+      "batch_id": 3,
+      "global_batch": 403,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 1.2013880891331725
+    },
+    {
+      "batch_id": 4,
+      "global_batch": 404,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 1.232158716533853
+    },
+    {
+      "batch_id": 5,
+      "global_batch": 405,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 1.3214452858750199
+    },
+    {
+      "batch_id": 6,
+      "global_batch": 406,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 1.1646188215623692
+    },
+    {
+      "batch_id": 7,
+      "global_batch": 407,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 1.0835901009670459
+    },
+    {
+      "batch_id": 8,
+      "global_batch": 408,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 1.0713603847729856
+    },
+    {
+      "batch_id": 9,
+      "global_batch": 409,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 1.0520136869691679
+    },
+    {
+      "batch_id": 10,
+      "global_batch": 410,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 1.0516877778158271
+    },
+    {
+      "batch_id": 11,
+      "global_batch": 411,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.9959161918389202
+    },
+    {
+      "batch_id": 12,
+      "global_batch": 412,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 1.0188210939195435
+    },
+    {
+      "batch_id": 13,
+      "global_batch": 413,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.9685801980016998
+    },
+    {
+      "batch_id": 14,
+      "global_batch": 414,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.9818339727930314
+    },
+    {
+      "batch_id": 15,
+      "global_batch": 415,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.9554198833803729
+    },
+    {
+      "batch_id": 16,
+      "global_batch": 416,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.9173031941680907
+    },
+    {
+      "batch_id": 17,
+      "global_batch": 417,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.9211246337972553
+    },
+    {
+      "batch_id": 18,
+      "global_batch": 418,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.8674657331997652
+    },
+    {
+      "batch_id": 19,
+      "global_batch": 419,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.8986040570532084
+    },
+    {
+      "batch_id": 20,
+      "global_batch": 420,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.9351270400768257
+    },
+    {
+      "batch_id": 21,
+      "global_batch": 421,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.8544442784754844
+    },
+    {
+      "batch_id": 22,
+      "global_batch": 422,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.8616883357947
+    },
+    {
+      "batch_id": 23,
+      "global_batch": 423,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.8974016961932405
+    },
+    {
+      "batch_id": 24,
+      "global_batch": 424,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.8157915064885994
+    },
+    {
+      "batch_id": 25,
+      "global_batch": 425,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.8738744000446604
+    },
+    {
+      "batch_id": 26,
+      "global_batch": 426,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.8644326136305519
+    },
+    {
+      "batch_id": 27,
+      "global_batch": 427,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.8699347472521994
+    },
+    {
+      "batch_id": 28,
+      "global_batch": 428,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.7800142162379539
+    },
+    {
+      "batch_id": 29,
+      "global_batch": 429,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.7867891003630506
+    },
+    {
+      "batch_id": 30,
+      "global_batch": 430,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.7420798291568081
+    },
+    {
+      "batch_id": 31,
+      "global_batch": 431,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.8355316342725325
+    },
+    {
+      "batch_id": 32,
+      "global_batch": 432,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.6498613235040238
+    },
+    {
+      "batch_id": 33,
+      "global_batch": 433,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.6779943887099535
+    },
+    {
+      "batch_id": 34,
+      "global_batch": 434,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.7318436124947617
+    },
+    {
+      "batch_id": 35,
+      "global_batch": 435,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.7737379974728136
+    },
+    {
+      "batch_id": 36,
+      "global_batch": 436,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.7502081047309267
+    },
+    {
+      "batch_id": 37,
+      "global_batch": 437,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.6893068861018724
+    },
+    {
+      "batch_id": 38,
+      "global_batch": 438,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.6746343425561813
+    },
+    {
+      "batch_id": 39,
+      "global_batch": 439,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.6157812916177807
+    },
+    {
+      "batch_id": 40,
+      "global_batch": 440,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.669304344275984
+    },
+    {
+      "batch_id": 41,
+      "global_batch": 441,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.6592462937800678
+    },
+    {
+      "batch_id": 42,
+      "global_batch": 442,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.7240729502477024
+    },
+    {
+      "batch_id": 43,
+      "global_batch": 443,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.6446969814484268
+    },
+    {
+      "batch_id": 44,
+      "global_batch": 444,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.5562977912278175
+    },
+    {
+      "batch_id": 45,
+      "global_batch": 445,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.6089738062165252
+    },
+    {
+      "batch_id": 46,
+      "global_batch": 446,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.5426610279325274
+    },
+    {
+      "batch_id": 47,
+      "global_batch": 447,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.545865733852261
+    },
+    {
+      "batch_id": 48,
+      "global_batch": 448,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.5220424561571521
+    },
+    {
+      "batch_id": 49,
+      "global_batch": 449,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.49850298326356535
+    },
+    {
+      "batch_id": 50,
+      "global_batch": 450,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.6419968763937205
+    },
+    {
+      "batch_id": 51,
+      "global_batch": 451,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.574298830894894
+    },
+    {
+      "batch_id": 52,
+      "global_batch": 452,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.6634481903597967
+    },
+    {
+      "batch_id": 53,
+      "global_batch": 453,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.5143424925104749
+    },
+    {
+      "batch_id": 54,
+      "global_batch": 454,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.523020926142861
+    },
+    {
+      "batch_id": 55,
+      "global_batch": 455,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.5637540137227225
+    },
+    {
+      "batch_id": 56,
+      "global_batch": 456,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.5863010441426371
+    },
+    {
+      "batch_id": 57,
+      "global_batch": 457,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.48552688718842163
+    },
+    {
+      "batch_id": 58,
+      "global_batch": 458,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.48794895524680537
+    },
+    {
+      "batch_id": 59,
+      "global_batch": 459,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.4474319198368991
+    },
+    {
+      "batch_id": 60,
+      "global_batch": 460,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.4740340615492762
+    },
+    {
+      "batch_id": 61,
+      "global_batch": 461,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.4060672502813393
+    },
+    {
+      "batch_id": 62,
+      "global_batch": 462,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.41858855016191343
+    },
+    {
+      "batch_id": 63,
+      "global_batch": 463,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.41020933207953025
+    },
+    {
+      "batch_id": 64,
+      "global_batch": 464,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.41638018012736505
+    },
+    {
+      "batch_id": 65,
+      "global_batch": 465,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.38315988560335407
+    },
+    {
+      "batch_id": 66,
+      "global_batch": 466,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.41432591210913394
+    },
+    {
+      "batch_id": 67,
+      "global_batch": 467,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.44175860164477776
+    },
+    {
+      "batch_id": 68,
+      "global_batch": 468,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.3658734892595756
+    },
+    {
+      "batch_id": 69,
+      "global_batch": 469,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.38853888194620767
+    },
+    {
+      "batch_id": 70,
+      "global_batch": 470,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.41708004484204386
+    },
+    {
+      "batch_id": 71,
+      "global_batch": 471,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.25053034812473196
+    },
+    {
+      "batch_id": 72,
+      "global_batch": 472,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.35405396504807946
+    },
+    {
+      "batch_id": 73,
+      "global_batch": 473,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.3399597463268257
+    },
+    {
+      "batch_id": 74,
+      "global_batch": 474,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.35556555562833403
+    },
+    {
+      "batch_id": 75,
+      "global_batch": 475,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.33179661141182654
+    },
+    {
+      "batch_id": 76,
+      "global_batch": 476,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.312094927754348
+    },
+    {
+      "batch_id": 77,
+      "global_batch": 477,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.34274558677260997
+    },
+    {
+      "batch_id": 78,
+      "global_batch": 478,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.3962325564293323
+    },
+    {
+      "batch_id": 79,
+      "global_batch": 479,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.35319682539394115
+    },
+    {
+      "batch_id": 80,
+      "global_batch": 480,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.36244036010411756
+    },
+    {
+      "batch_id": 81,
+      "global_batch": 481,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.3265922582393964
+    },
+    {
+      "batch_id": 82,
+      "global_batch": 482,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.3781055041470952
+    },
+    {
+      "batch_id": 83,
+      "global_batch": 483,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.41343076198572837
+    },
+    {
+      "batch_id": 84,
+      "global_batch": 484,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.3507857500601653
+    },
+    {
+      "batch_id": 85,
+      "global_batch": 485,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.3336109116940919
+    },
+    {
+      "batch_id": 86,
+      "global_batch": 486,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.3035662883604516
+    },
+    {
+      "batch_id": 87,
+      "global_batch": 487,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.36123642554645946
+    },
+    {
+      "batch_id": 88,
+      "global_batch": 488,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.34696524708842125
+    },
+    {
+      "batch_id": 89,
+      "global_batch": 489,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.36004734432220425
+    },
+    {
+      "batch_id": 90,
+      "global_batch": 490,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.39162520952305957
+    },
+    {
+      "batch_id": 91,
+      "global_batch": 491,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.29546994729358955
+    },
+    {
+      "batch_id": 92,
+      "global_batch": 492,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.3532445914525555
+    },
+    {
+      "batch_id": 93,
+      "global_batch": 493,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.31492129565018223
+    },
+    {
+      "batch_id": 94,
+      "global_batch": 494,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.31700104872425305
+    },
+    {
+      "batch_id": 95,
+      "global_batch": 495,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.3929736329737472
+    },
+    {
+      "batch_id": 96,
+      "global_batch": 496,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.2832583151199627
+    },
+    {
+      "batch_id": 97,
+      "global_batch": 497,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.3547594536444366
+    },
+    {
+      "batch_id": 98,
+      "global_batch": 498,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.3331379049565636
+    },
+    {
+      "batch_id": 99,
+      "global_batch": 499,
+      "task_idx": 4,
+      "task_name": "DMPro",
+      "loss": 0.3327607454125798
+    },
+    {
+      "batch_id": 0,
+      "global_batch": 500,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 2.8172360277743134
+    },
+    {
+      "batch_id": 1,
+      "global_batch": 501,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 2.4660272482440257
+    },
+    {
+      "batch_id": 2,
+      "global_batch": 502,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 2.737171540932854
+    },
+    {
+      "batch_id": 3,
+      "global_batch": 503,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 2.240710035412726
+    },
+    {
+      "batch_id": 4,
+      "global_batch": 504,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 2.0679747436397347
+    },
+    {
+      "batch_id": 5,
+      "global_batch": 505,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 1.8685537695564345
+    },
+    {
+      "batch_id": 6,
+      "global_batch": 506,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 1.9257038259435648
+    },
+    {
+      "batch_id": 7,
+      "global_batch": 507,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 1.7487579764232795
+    },
+    {
+      "batch_id": 8,
+      "global_batch": 508,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 1.7605817300151227
+    },
+    {
+      "batch_id": 9,
+      "global_batch": 509,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 1.598540535757203
+    },
+    {
+      "batch_id": 10,
+      "global_batch": 510,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 1.422747096545268
+    },
+    {
+      "batch_id": 11,
+      "global_batch": 511,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 1.4943587133812688
+    },
+    {
+      "batch_id": 12,
+      "global_batch": 512,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 1.3178984345103517
+    },
+    {
+      "batch_id": 13,
+      "global_batch": 513,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 1.2603208274182096
+    },
+    {
+      "batch_id": 14,
+      "global_batch": 514,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 1.1928066383366585
+    },
+    {
+      "batch_id": 15,
+      "global_batch": 515,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 1.1356757137420537
+    },
+    {
+      "batch_id": 16,
+      "global_batch": 516,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 1.0699909613217486
+    },
+    {
+      "batch_id": 17,
+      "global_batch": 517,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 1.0944968290877468
+    },
+    {
+      "batch_id": 18,
+      "global_batch": 518,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 1.1350257367956396
+    },
+    {
+      "batch_id": 19,
+      "global_batch": 519,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 1.0184067584887204
+    },
+    {
+      "batch_id": 20,
+      "global_batch": 520,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.9642940298485905
+    },
+    {
+      "batch_id": 21,
+      "global_batch": 521,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.9947531801224619
+    },
+    {
+      "batch_id": 22,
+      "global_batch": 522,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.966641539113025
+    },
+    {
+      "batch_id": 23,
+      "global_batch": 523,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.97724187969789
+    },
+    {
+      "batch_id": 24,
+      "global_batch": 524,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.9349602497641921
+    },
+    {
+      "batch_id": 25,
+      "global_batch": 525,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.9224121389910622
+    },
+    {
+      "batch_id": 26,
+      "global_batch": 526,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.9025776804990848
+    },
+    {
+      "batch_id": 27,
+      "global_batch": 527,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.9210694747998701
+    },
+    {
+      "batch_id": 28,
+      "global_batch": 528,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.8793483843891585
+    },
+    {
+      "batch_id": 29,
+      "global_batch": 529,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.8650650060266419
+    },
+    {
+      "batch_id": 30,
+      "global_batch": 530,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.857905084248891
+    },
+    {
+      "batch_id": 31,
+      "global_batch": 531,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.8456540339282116
+    },
+    {
+      "batch_id": 32,
+      "global_batch": 532,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.8316723621334544
+    },
+    {
+      "batch_id": 33,
+      "global_batch": 533,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.8069229195670027
+    },
+    {
+      "batch_id": 34,
+      "global_batch": 534,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.7966774652312806
+    },
+    {
+      "batch_id": 35,
+      "global_batch": 535,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.8187945703921475
+    },
+    {
+      "batch_id": 36,
+      "global_batch": 536,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.7646543180833351
+    },
+    {
+      "batch_id": 37,
+      "global_batch": 537,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.7662904937323181
+    },
+    {
+      "batch_id": 38,
+      "global_batch": 538,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.7764034232796047
+    },
+    {
+      "batch_id": 39,
+      "global_batch": 539,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.6851021529290692
+    },
+    {
+      "batch_id": 40,
+      "global_batch": 540,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.7432465758744418
+    },
+    {
+      "batch_id": 41,
+      "global_batch": 541,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.7168709505092322
+    },
+    {
+      "batch_id": 42,
+      "global_batch": 542,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.6594977575080424
+    },
+    {
+      "batch_id": 43,
+      "global_batch": 543,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.6592739220009428
+    },
+    {
+      "batch_id": 44,
+      "global_batch": 544,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.6907621936106219
+    },
+    {
+      "batch_id": 45,
+      "global_batch": 545,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.6006110451932898
+    },
+    {
+      "batch_id": 46,
+      "global_batch": 546,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.5968251493756581
+    },
+    {
+      "batch_id": 47,
+      "global_batch": 547,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.5713576238566591
+    },
+    {
+      "batch_id": 48,
+      "global_batch": 548,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.5900320675021677
+    },
+    {
+      "batch_id": 49,
+      "global_batch": 549,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.5396378316812249
+    },
+    {
+      "batch_id": 50,
+      "global_batch": 550,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.5575635400645097
+    },
+    {
+      "batch_id": 51,
+      "global_batch": 551,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.5238308683008639
+    },
+    {
+      "batch_id": 52,
+      "global_batch": 552,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.533345538109414
+    },
+    {
+      "batch_id": 53,
+      "global_batch": 553,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.47544646320289835
+    },
+    {
+      "batch_id": 54,
+      "global_batch": 554,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.5076422955805745
+    },
+    {
+      "batch_id": 55,
+      "global_batch": 555,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.4353799829157169
+    },
+    {
+      "batch_id": 56,
+      "global_batch": 556,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.4345684604389132
+    },
+    {
+      "batch_id": 57,
+      "global_batch": 557,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.44472793094036045
+    },
+    {
+      "batch_id": 58,
+      "global_batch": 558,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.40294402547110975
+    },
+    {
+      "batch_id": 59,
+      "global_batch": 559,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.3960720016610503
+    },
+    {
+      "batch_id": 60,
+      "global_batch": 560,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.4330827267878017
+    },
+    {
+      "batch_id": 61,
+      "global_batch": 561,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.36368778510519995
+    },
+    {
+      "batch_id": 62,
+      "global_batch": 562,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.37417461891878745
+    },
+    {
+      "batch_id": 63,
+      "global_batch": 563,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.32406585374002567
+    },
+    {
+      "batch_id": 64,
+      "global_batch": 564,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.3191718232082753
+    },
+    {
+      "batch_id": 65,
+      "global_batch": 565,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.37378128151913825
+    },
+    {
+      "batch_id": 66,
+      "global_batch": 566,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.3107161763533327
+    },
+    {
+      "batch_id": 67,
+      "global_batch": 567,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.3540616409292969
+    },
+    {
+      "batch_id": 68,
+      "global_batch": 568,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.35085688623491584
+    },
+    {
+      "batch_id": 69,
+      "global_batch": 569,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.33770909118122094
+    },
+    {
+      "batch_id": 70,
+      "global_batch": 570,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.33975529374240704
+    },
+    {
+      "batch_id": 71,
+      "global_batch": 571,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.34240843732217247
+    },
+    {
+      "batch_id": 72,
+      "global_batch": 572,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.2944774748632213
+    },
+    {
+      "batch_id": 73,
+      "global_batch": 573,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.33575786317520656
+    },
+    {
+      "batch_id": 74,
+      "global_batch": 574,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.30524221374091287
+    },
+    {
+      "batch_id": 75,
+      "global_batch": 575,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.29112486419159533
+    },
+    {
+      "batch_id": 76,
+      "global_batch": 576,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.309772516001797
+    },
+    {
+      "batch_id": 77,
+      "global_batch": 577,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.34219709972757745
+    },
+    {
+      "batch_id": 78,
+      "global_batch": 578,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.32544339864970623
+    },
+    {
+      "batch_id": 79,
+      "global_batch": 579,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.2957442006378449
+    },
+    {
+      "batch_id": 80,
+      "global_batch": 580,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.2748345549390024
+    },
+    {
+      "batch_id": 81,
+      "global_batch": 581,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.3212240385315517
+    },
+    {
+      "batch_id": 82,
+      "global_batch": 582,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.38890669125460353
+    },
+    {
+      "batch_id": 83,
+      "global_batch": 583,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.34352449688200876
+    },
+    {
+      "batch_id": 84,
+      "global_batch": 584,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.2552245521847494
+    },
+    {
+      "batch_id": 85,
+      "global_batch": 585,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.3069168692604603
+    },
+    {
+      "batch_id": 86,
+      "global_batch": 586,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.3986386048927496
+    },
+    {
+      "batch_id": 87,
+      "global_batch": 587,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.34428357860752556
+    },
+    {
+      "batch_id": 88,
+      "global_batch": 588,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.2541504762830391
+    },
+    {
+      "batch_id": 89,
+      "global_batch": 589,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.2919237512020383
+    },
+    {
+      "batch_id": 90,
+      "global_batch": 590,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.2576313371859198
+    },
+    {
+      "batch_id": 91,
+      "global_batch": 591,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.2629716469304691
+    },
+    {
+      "batch_id": 92,
+      "global_batch": 592,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.26748143161860144
+    },
+    {
+      "batch_id": 93,
+      "global_batch": 593,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.35377923254241783
+    },
+    {
+      "batch_id": 94,
+      "global_batch": 594,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.2784641504400719
+    },
+    {
+      "batch_id": 95,
+      "global_batch": 595,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.2914497372279164
+    },
+    {
+      "batch_id": 96,
+      "global_batch": 596,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.22661716299714574
+    },
+    {
+      "batch_id": 97,
+      "global_batch": 597,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.3499094058388388
+    },
+    {
+      "batch_id": 98,
+      "global_batch": 598,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.21796929778329904
+    },
+    {
+      "batch_id": 99,
+      "global_batch": 599,
+      "task_idx": 5,
+      "task_name": "DMAnti",
+      "loss": 0.3051045157836768
+    }
+  ],
+  "eval": {
+    "DelayPro": [
+      {
+        "batch_id": 9,
+        "global_batch": 9,
+        "results": {
+          "loss": 0.19583720957133977,
+          "acc": 1.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 19,
+        "global_batch": 19,
+        "results": {
+          "loss": 0.14873217698034633,
+          "acc": 1.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 29,
+        "global_batch": 29,
+        "results": {
+          "loss": 0.09102569699007625,
+          "acc": 1.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 39,
+        "global_batch": 39,
+        "results": {
+          "loss": 0.05877635259971622,
+          "acc": 1.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 49,
+        "global_batch": 49,
+        "results": {
+          "loss": 0.03547891352343638,
+          "acc": 1.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 59,
+        "global_batch": 59,
+        "results": {
+          "loss": 0.025571168619669873,
+          "acc": 1.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 69,
+        "global_batch": 69,
+        "results": {
+          "loss": 0.024119524834926694,
+          "acc": 1.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 79,
+        "global_batch": 79,
+        "results": {
+          "loss": 0.02364248166334832,
+          "acc": 1.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 89,
+        "global_batch": 89,
+        "results": {
+          "loss": 0.023460945186512122,
+          "acc": 1.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 99,
+        "global_batch": 99,
+        "results": {
+          "loss": 0.022850488462951013,
+          "acc": 1.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 9,
+        "global_batch": 109,
+        "results": {
+          "loss": 0.03672094164050096,
+          "acc": 1.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 19,
+        "global_batch": 119,
+        "results": {
+          "loss": 0.06882813542930276,
+          "acc": 1.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 29,
+        "global_batch": 129,
+        "results": {
+          "loss": 0.09283029815502868,
+          "acc": 0.91,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 39,
+        "global_batch": 139,
+        "results": {
+          "loss": 0.1092064551224987,
+          "acc": 0.26,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 49,
+        "global_batch": 149,
+        "results": {
+          "loss": 0.12226131450088207,
+          "acc": 0.105,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 59,
+        "global_batch": 159,
+        "results": {
+          "loss": 0.1414418516870694,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 69,
+        "global_batch": 169,
+        "results": {
+          "loss": 0.15339993678596944,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 79,
+        "global_batch": 179,
+        "results": {
+          "loss": 0.17089765572216706,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 89,
+        "global_batch": 189,
+        "results": {
+          "loss": 0.18458301128222437,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 99,
+        "global_batch": 199,
+        "results": {
+          "loss": 0.20537365002943603,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 9,
+        "global_batch": 209,
+        "results": {
+          "loss": 0.21264896604687591,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 19,
+        "global_batch": 219,
+        "results": {
+          "loss": 0.22152059598704,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 29,
+        "global_batch": 229,
+        "results": {
+          "loss": 0.21472357141893147,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 39,
+        "global_batch": 239,
+        "results": {
+          "loss": 0.20551937489734157,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 49,
+        "global_batch": 249,
+        "results": {
+          "loss": 0.1928454709719589,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 59,
+        "global_batch": 259,
+        "results": {
+          "loss": 0.18707651928284538,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 69,
+        "global_batch": 269,
+        "results": {
+          "loss": 0.1945706370610615,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 79,
+        "global_batch": 279,
+        "results": {
+          "loss": 0.1813494031463791,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 89,
+        "global_batch": 289,
+        "results": {
+          "loss": 0.1797553522973449,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 99,
+        "global_batch": 299,
+        "results": {
+          "loss": 0.16720904336170406,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 9,
+        "global_batch": 309,
+        "results": {
+          "loss": 0.16358885580078172,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 19,
+        "global_batch": 319,
+        "results": {
+          "loss": 0.1708835501077119,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 29,
+        "global_batch": 329,
+        "results": {
+          "loss": 0.17613994344947106,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 39,
+        "global_batch": 339,
+        "results": {
+          "loss": 0.17903879856900026,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 49,
+        "global_batch": 349,
+        "results": {
+          "loss": 0.1885427479110941,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 59,
+        "global_batch": 359,
+        "results": {
+          "loss": 0.17645246914499815,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 69,
+        "global_batch": 369,
+        "results": {
+          "loss": 0.18374665557927178,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 79,
+        "global_batch": 379,
+        "results": {
+          "loss": 0.19331465629796074,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 89,
+        "global_batch": 389,
+        "results": {
+          "loss": 0.19863523718166431,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 99,
+        "global_batch": 399,
+        "results": {
+          "loss": 0.20848289373023485,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 9,
+        "global_batch": 409,
+        "results": {
+          "loss": 0.20630014187328402,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 19,
+        "global_batch": 419,
+        "results": {
+          "loss": 0.19771946514746716,
+          "acc": 0.11,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 29,
+        "global_batch": 429,
+        "results": {
+          "loss": 0.19892736483475937,
+          "acc": 0.115,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 39,
+        "global_batch": 439,
+        "results": {
+          "loss": 0.19711331345808594,
+          "acc": 0.115,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 49,
+        "global_batch": 449,
+        "results": {
+          "loss": 0.18223968222163203,
+          "acc": 0.13,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 59,
+        "global_batch": 459,
+        "results": {
+          "loss": 0.20436201332399512,
+          "acc": 0.145,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 69,
+        "global_batch": 469,
+        "results": {
+          "loss": 0.23293390436170278,
+          "acc": 0.1,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 79,
+        "global_batch": 479,
+        "results": {
+          "loss": 0.2394125755843741,
+          "acc": 0.18,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 89,
+        "global_batch": 489,
+        "results": {
+          "loss": 0.29414048132892456,
+          "acc": 0.12,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 99,
+        "global_batch": 499,
+        "results": {
+          "loss": 0.30527231464892407,
+          "acc": 0.1,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 9,
+        "global_batch": 509,
+        "results": {
+          "loss": 0.22056693181104697,
+          "acc": 0.095,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 19,
+        "global_batch": 519,
+        "results": {
+          "loss": 0.20449000890537306,
+          "acc": 0.105,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 29,
+        "global_batch": 529,
+        "results": {
+          "loss": 0.22228078461903278,
+          "acc": 0.015,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 39,
+        "global_batch": 539,
+        "results": {
+          "loss": 0.2185672466037497,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 49,
+        "global_batch": 549,
+        "results": {
+          "loss": 0.25896947411254473,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 59,
+        "global_batch": 559,
+        "results": {
+          "loss": 0.30625058954766937,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 69,
+        "global_batch": 569,
+        "results": {
+          "loss": 0.3428825148683608,
+          "acc": 0.005,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 79,
+        "global_batch": 579,
+        "results": {
+          "loss": 0.381204476682812,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 89,
+        "global_batch": 589,
+        "results": {
+          "loss": 0.37797251390947245,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 99,
+        "global_batch": 599,
+        "results": {
+          "loss": 0.35738179954197336,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      }
+    ],
+    "DelayAnti": [
+      {
+        "batch_id": 9,
+        "global_batch": 109,
+        "results": {
+          "loss": 0.3212199522320931,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 19,
+        "global_batch": 119,
+        "results": {
+          "loss": 0.22391870776228145,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 29,
+        "global_batch": 129,
+        "results": {
+          "loss": 0.1725657690975005,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 39,
+        "global_batch": 139,
+        "results": {
+          "loss": 0.14563489747044628,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 49,
+        "global_batch": 149,
+        "results": {
+          "loss": 0.12782509978659057,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 59,
+        "global_batch": 159,
+        "results": {
+          "loss": 0.11685236529774666,
+          "acc": 0.12,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 69,
+        "global_batch": 169,
+        "results": {
+          "loss": 0.10173722798941519,
+          "acc": 0.145,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 79,
+        "global_batch": 179,
+        "results": {
+          "loss": 0.09461922864252668,
+          "acc": 0.275,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 89,
+        "global_batch": 189,
+        "results": {
+          "loss": 0.08244568755124,
+          "acc": 0.625,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 99,
+        "global_batch": 199,
+        "results": {
+          "loss": 0.06704809922721756,
+          "acc": 0.91,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 9,
+        "global_batch": 209,
+        "results": {
+          "loss": 0.06455828066396402,
+          "acc": 1.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 19,
+        "global_batch": 219,
+        "results": {
+          "loss": 0.06555748183826121,
+          "acc": 0.785,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 29,
+        "global_batch": 229,
+        "results": {
+          "loss": 0.06643294959235144,
+          "acc": 0.975,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 39,
+        "global_batch": 239,
+        "results": {
+          "loss": 0.0664062815839829,
+          "acc": 1.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 49,
+        "global_batch": 249,
+        "results": {
+          "loss": 0.06972081932505496,
+          "acc": 1.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 59,
+        "global_batch": 259,
+        "results": {
+          "loss": 0.07511918647226035,
+          "acc": 1.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 69,
+        "global_batch": 269,
+        "results": {
+          "loss": 0.07814608299292236,
+          "acc": 1.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 79,
+        "global_batch": 279,
+        "results": {
+          "loss": 0.08027208187813983,
+          "acc": 1.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 89,
+        "global_batch": 289,
+        "results": {
+          "loss": 0.08420018766512354,
+          "acc": 1.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 99,
+        "global_batch": 299,
+        "results": {
+          "loss": 0.087172761701718,
+          "acc": 1.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 9,
+        "global_batch": 309,
+        "results": {
+          "loss": 0.08694347315048752,
+          "acc": 1.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 19,
+        "global_batch": 319,
+        "results": {
+          "loss": 0.08565131175668242,
+          "acc": 1.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 29,
+        "global_batch": 329,
+        "results": {
+          "loss": 0.0819004915274014,
+          "acc": 1.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 39,
+        "global_batch": 339,
+        "results": {
+          "loss": 0.0847539852989693,
+          "acc": 1.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 49,
+        "global_batch": 349,
+        "results": {
+          "loss": 0.0824027506702368,
+          "acc": 1.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 59,
+        "global_batch": 359,
+        "results": {
+          "loss": 0.08051202709531605,
+          "acc": 1.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 69,
+        "global_batch": 369,
+        "results": {
+          "loss": 0.07569793774124584,
+          "acc": 1.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 79,
+        "global_batch": 379,
+        "results": {
+          "loss": 0.0756750042452434,
+          "acc": 1.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 89,
+        "global_batch": 389,
+        "results": {
+          "loss": 0.07403682720426424,
+          "acc": 0.945,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 99,
+        "global_batch": 399,
+        "results": {
+          "loss": 0.06788460337476654,
+          "acc": 0.985,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 9,
+        "global_batch": 409,
+        "results": {
+          "loss": 0.08216847603083463,
+          "acc": 0.52,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 19,
+        "global_batch": 419,
+        "results": {
+          "loss": 0.09431515825973967,
+          "acc": 0.245,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 29,
+        "global_batch": 429,
+        "results": {
+          "loss": 0.10945214230243909,
+          "acc": 0.22,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 39,
+        "global_batch": 439,
+        "results": {
+          "loss": 0.1097581939177622,
+          "acc": 0.19,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 49,
+        "global_batch": 449,
+        "results": {
+          "loss": 0.13541149275756503,
+          "acc": 0.17,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 59,
+        "global_batch": 459,
+        "results": {
+          "loss": 0.1594164563190831,
+          "acc": 0.155,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 69,
+        "global_batch": 469,
+        "results": {
+          "loss": 0.18634913407511888,
+          "acc": 0.145,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 79,
+        "global_batch": 479,
+        "results": {
+          "loss": 0.2279382011178837,
+          "acc": 0.1,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 89,
+        "global_batch": 489,
+        "results": {
+          "loss": 0.27850890020029495,
+          "acc": 0.105,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 99,
+        "global_batch": 499,
+        "results": {
+          "loss": 0.2562984273710082,
+          "acc": 0.115,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 9,
+        "global_batch": 509,
+        "results": {
+          "loss": 0.12953767348272402,
+          "acc": 0.2,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 19,
+        "global_batch": 519,
+        "results": {
+          "loss": 0.10823517914328626,
+          "acc": 0.345,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 29,
+        "global_batch": 529,
+        "results": {
+          "loss": 0.10260875065860992,
+          "acc": 0.185,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 39,
+        "global_batch": 539,
+        "results": {
+          "loss": 0.10446655082423004,
+          "acc": 0.14,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 49,
+        "global_batch": 549,
+        "results": {
+          "loss": 0.09721571809009066,
+          "acc": 0.335,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 59,
+        "global_batch": 559,
+        "results": {
+          "loss": 0.10114279244686447,
+          "acc": 0.17,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 69,
+        "global_batch": 569,
+        "results": {
+          "loss": 0.11129841679079433,
+          "acc": 0.175,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 79,
+        "global_batch": 579,
+        "results": {
+          "loss": 0.12293434503770839,
+          "acc": 0.16,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 89,
+        "global_batch": 589,
+        "results": {
+          "loss": 0.11452071048290056,
+          "acc": 0.225,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 99,
+        "global_batch": 599,
+        "results": {
+          "loss": 0.11873376303171784,
+          "acc": 0.235,
+          "acc_strict": 0.0
+        }
+      }
+    ],
+    "MemoryPro": [
+      {
+        "batch_id": 9,
+        "global_batch": 209,
+        "results": {
+          "loss": 0.10725979272537563,
+          "acc": 0.005,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 19,
+        "global_batch": 219,
+        "results": {
+          "loss": 0.10402394523639868,
+          "acc": 0.045,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 29,
+        "global_batch": 229,
+        "results": {
+          "loss": 0.10422232971462599,
+          "acc": 0.03,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 39,
+        "global_batch": 239,
+        "results": {
+          "loss": 0.1065772942440119,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 49,
+        "global_batch": 249,
+        "results": {
+          "loss": 0.10564355755475446,
+          "acc": 0.025,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 59,
+        "global_batch": 259,
+        "results": {
+          "loss": 0.10241736566111793,
+          "acc": 0.005,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 69,
+        "global_batch": 269,
+        "results": {
+          "loss": 0.09958437653108168,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 79,
+        "global_batch": 279,
+        "results": {
+          "loss": 0.1025388719094375,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 89,
+        "global_batch": 289,
+        "results": {
+          "loss": 0.09837725534169411,
+          "acc": 0.015,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 99,
+        "global_batch": 299,
+        "results": {
+          "loss": 0.09796545350311563,
+          "acc": 0.04,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 9,
+        "global_batch": 309,
+        "results": {
+          "loss": 0.09890396952521993,
+          "acc": 0.015,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 19,
+        "global_batch": 319,
+        "results": {
+          "loss": 0.09960307819573636,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 29,
+        "global_batch": 329,
+        "results": {
+          "loss": 0.09929640105528609,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 39,
+        "global_batch": 339,
+        "results": {
+          "loss": 0.09714216971227298,
+          "acc": 0.015,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 49,
+        "global_batch": 349,
+        "results": {
+          "loss": 0.10134176798469849,
+          "acc": 0.01,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 59,
+        "global_batch": 359,
+        "results": {
+          "loss": 0.09540070438204555,
+          "acc": 0.01,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 69,
+        "global_batch": 369,
+        "results": {
+          "loss": 0.10064322594298375,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 79,
+        "global_batch": 379,
+        "results": {
+          "loss": 0.10604564326541359,
+          "acc": 0.005,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 89,
+        "global_batch": 389,
+        "results": {
+          "loss": 0.10250656983072788,
+          "acc": 0.03,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 99,
+        "global_batch": 399,
+        "results": {
+          "loss": 0.10555592236553726,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 9,
+        "global_batch": 409,
+        "results": {
+          "loss": 0.11401502522754234,
+          "acc": 0.09,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 19,
+        "global_batch": 419,
+        "results": {
+          "loss": 0.11914989578928722,
+          "acc": 0.115,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 29,
+        "global_batch": 429,
+        "results": {
+          "loss": 0.1188602836662425,
+          "acc": 0.14,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 39,
+        "global_batch": 439,
+        "results": {
+          "loss": 0.11924242418899929,
+          "acc": 0.1,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 49,
+        "global_batch": 449,
+        "results": {
+          "loss": 0.1311892994311686,
+          "acc": 0.085,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 59,
+        "global_batch": 459,
+        "results": {
+          "loss": 0.14169465884270682,
+          "acc": 0.14,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 69,
+        "global_batch": 469,
+        "results": {
+          "loss": 0.19330881664747554,
+          "acc": 0.095,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 79,
+        "global_batch": 479,
+        "results": {
+          "loss": 0.21840873478978323,
+          "acc": 0.155,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 89,
+        "global_batch": 489,
+        "results": {
+          "loss": 0.3601797998985552,
+          "acc": 0.105,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 99,
+        "global_batch": 499,
+        "results": {
+          "loss": 0.30375257534123284,
+          "acc": 0.14,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 9,
+        "global_batch": 509,
+        "results": {
+          "loss": 0.14952714521442656,
+          "acc": 0.04,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 19,
+        "global_batch": 519,
+        "results": {
+          "loss": 0.13143552554850652,
+          "acc": 0.045,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 29,
+        "global_batch": 529,
+        "results": {
+          "loss": 0.12938340997785563,
+          "acc": 0.07,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 39,
+        "global_batch": 539,
+        "results": {
+          "loss": 0.13665677023472075,
+          "acc": 0.095,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 49,
+        "global_batch": 549,
+        "results": {
+          "loss": 0.15324511820457032,
+          "acc": 0.035,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 59,
+        "global_batch": 559,
+        "results": {
+          "loss": 0.17887580278794804,
+          "acc": 0.05,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 69,
+        "global_batch": 569,
+        "results": {
+          "loss": 0.187786309894817,
+          "acc": 0.06,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 79,
+        "global_batch": 579,
+        "results": {
+          "loss": 0.2155407238132215,
+          "acc": 0.04,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 89,
+        "global_batch": 589,
+        "results": {
+          "loss": 0.2005737570980506,
+          "acc": 0.02,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 99,
+        "global_batch": 599,
+        "results": {
+          "loss": 0.21452869586611736,
+          "acc": 0.095,
+          "acc_strict": 0.0
+        }
+      }
+    ],
+    "MemoryAnti": [
+      {
+        "batch_id": 9,
+        "global_batch": 309,
+        "results": {
+          "loss": 0.0950193918615637,
+          "acc": 0.14,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 19,
+        "global_batch": 319,
+        "results": {
+          "loss": 0.0890071921890208,
+          "acc": 0.455,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 29,
+        "global_batch": 329,
+        "results": {
+          "loss": 0.09107044337927561,
+          "acc": 0.565,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 39,
+        "global_batch": 339,
+        "results": {
+          "loss": 0.08892073161270787,
+          "acc": 0.24,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 49,
+        "global_batch": 349,
+        "results": {
+          "loss": 0.08995723343960005,
+          "acc": 0.295,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 59,
+        "global_batch": 359,
+        "results": {
+          "loss": 0.09143695676454644,
+          "acc": 0.19,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 69,
+        "global_batch": 369,
+        "results": {
+          "loss": 0.09155360013449182,
+          "acc": 0.29,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 79,
+        "global_batch": 379,
+        "results": {
+          "loss": 0.09143170398779482,
+          "acc": 0.155,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 89,
+        "global_batch": 389,
+        "results": {
+          "loss": 0.08819405649314398,
+          "acc": 0.145,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 99,
+        "global_batch": 399,
+        "results": {
+          "loss": 0.08765490868715203,
+          "acc": 0.24,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 9,
+        "global_batch": 409,
+        "results": {
+          "loss": 0.08496903332863277,
+          "acc": 0.135,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 19,
+        "global_batch": 419,
+        "results": {
+          "loss": 0.08827640560765623,
+          "acc": 0.145,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 29,
+        "global_batch": 429,
+        "results": {
+          "loss": 0.09667961676314711,
+          "acc": 0.125,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 39,
+        "global_batch": 439,
+        "results": {
+          "loss": 0.10386544939959778,
+          "acc": 0.085,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 49,
+        "global_batch": 449,
+        "results": {
+          "loss": 0.11544596555688401,
+          "acc": 0.08,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 59,
+        "global_batch": 459,
+        "results": {
+          "loss": 0.10993652926680433,
+          "acc": 0.15,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 69,
+        "global_batch": 469,
+        "results": {
+          "loss": 0.15608589347292498,
+          "acc": 0.14,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 79,
+        "global_batch": 479,
+        "results": {
+          "loss": 0.21555225231366948,
+          "acc": 0.13,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 89,
+        "global_batch": 489,
+        "results": {
+          "loss": 0.3270834891481755,
+          "acc": 0.115,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 99,
+        "global_batch": 499,
+        "results": {
+          "loss": 0.2844584272017391,
+          "acc": 0.1,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 9,
+        "global_batch": 509,
+        "results": {
+          "loss": 0.10428443240328253,
+          "acc": 0.15,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 19,
+        "global_batch": 519,
+        "results": {
+          "loss": 0.09713980746785285,
+          "acc": 0.13,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 29,
+        "global_batch": 529,
+        "results": {
+          "loss": 0.10232810865145918,
+          "acc": 0.145,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 39,
+        "global_batch": 539,
+        "results": {
+          "loss": 0.10143454550469087,
+          "acc": 0.14,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 49,
+        "global_batch": 549,
+        "results": {
+          "loss": 0.10003527174204117,
+          "acc": 0.16,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 59,
+        "global_batch": 559,
+        "results": {
+          "loss": 0.10950692781388749,
+          "acc": 0.15,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 69,
+        "global_batch": 569,
+        "results": {
+          "loss": 0.12651567353931492,
+          "acc": 0.185,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 79,
+        "global_batch": 579,
+        "results": {
+          "loss": 0.13797988894334778,
+          "acc": 0.165,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 89,
+        "global_batch": 589,
+        "results": {
+          "loss": 0.12260711620414907,
+          "acc": 0.21,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 99,
+        "global_batch": 599,
+        "results": {
+          "loss": 0.14151095883258702,
+          "acc": 0.13,
+          "acc_strict": 0.0
+        }
+      }
+    ],
+    "DMPro": [
+      {
+        "batch_id": 9,
+        "global_batch": 409,
+        "results": {
+          "loss": 0.1645402959261903,
+          "acc": 0.145,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 19,
+        "global_batch": 419,
+        "results": {
+          "loss": 0.14217836326268457,
+          "acc": 0.47,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 29,
+        "global_batch": 429,
+        "results": {
+          "loss": 0.12311094885089723,
+          "acc": 0.485,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 39,
+        "global_batch": 439,
+        "results": {
+          "loss": 0.11105327133659942,
+          "acc": 0.45,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 49,
+        "global_batch": 449,
+        "results": {
+          "loss": 0.08602648400388499,
+          "acc": 0.81,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 59,
+        "global_batch": 459,
+        "results": {
+          "loss": 0.06782568032863295,
+          "acc": 0.995,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 69,
+        "global_batch": 469,
+        "results": {
+          "loss": 0.054155328536586785,
+          "acc": 0.995,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 79,
+        "global_batch": 479,
+        "results": {
+          "loss": 0.05383416750830298,
+          "acc": 0.97,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 89,
+        "global_batch": 489,
+        "results": {
+          "loss": 0.04948541995018503,
+          "acc": 1.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 99,
+        "global_batch": 499,
+        "results": {
+          "loss": 0.05056358969306668,
+          "acc": 0.99,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 9,
+        "global_batch": 509,
+        "results": {
+          "loss": 0.09717702357133703,
+          "acc": 0.8,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 19,
+        "global_batch": 519,
+        "results": {
+          "loss": 0.14057268766896544,
+          "acc": 0.51,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 29,
+        "global_batch": 529,
+        "results": {
+          "loss": 0.15778154528228028,
+          "acc": 0.01,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 39,
+        "global_batch": 539,
+        "results": {
+          "loss": 0.18701285190886488,
+          "acc": 0.015,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 49,
+        "global_batch": 549,
+        "results": {
+          "loss": 0.22161832654074906,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 59,
+        "global_batch": 559,
+        "results": {
+          "loss": 0.3113200958164635,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 69,
+        "global_batch": 569,
+        "results": {
+          "loss": 0.40415150122397564,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 79,
+        "global_batch": 579,
+        "results": {
+          "loss": 0.44185505287903987,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 89,
+        "global_batch": 589,
+        "results": {
+          "loss": 0.4160564377773188,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 99,
+        "global_batch": 599,
+        "results": {
+          "loss": 0.4165872283452765,
+          "acc": 0.0,
+          "acc_strict": 0.0
+        }
+      }
+    ],
+    "DMAnti": [
+      {
+        "batch_id": 9,
+        "global_batch": 509,
+        "results": {
+          "loss": 0.2334207670332735,
+          "acc": 0.06,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 19,
+        "global_batch": 519,
+        "results": {
+          "loss": 0.15955264521273946,
+          "acc": 0.395,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 29,
+        "global_batch": 529,
+        "results": {
+          "loss": 0.1307596665044818,
+          "acc": 0.535,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 39,
+        "global_batch": 539,
+        "results": {
+          "loss": 0.10546428507510161,
+          "acc": 0.71,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 49,
+        "global_batch": 549,
+        "results": {
+          "loss": 0.0816499740670224,
+          "acc": 0.985,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 59,
+        "global_batch": 559,
+        "results": {
+          "loss": 0.057197645556299276,
+          "acc": 0.99,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 69,
+        "global_batch": 569,
+        "results": {
+          "loss": 0.049260935298297316,
+          "acc": 0.935,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 79,
+        "global_batch": 579,
+        "results": {
+          "loss": 0.04701606275744672,
+          "acc": 0.905,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 89,
+        "global_batch": 589,
+        "results": {
+          "loss": 0.04500698276740255,
+          "acc": 0.97,
+          "acc_strict": 0.0
+        }
+      },
+      {
+        "batch_id": 99,
+        "global_batch": 599,
+        "results": {
+          "loss": 0.04653580505720241,
+          "acc": 0.925,
+          "acc_strict": 0.0
+        }
+      }
+    ]
+  }
+}

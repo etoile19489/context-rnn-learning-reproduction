@@ -1,0 +1,54 @@
+{
+  "final_metrics": {
+    "per_task_accuracy": {
+      "DelayPro": 0.0,
+      "DelayAnti": 0.235,
+      "MemoryPro": 0.095,
+      "MemoryAnti": 0.13,
+      "DMPro": 0.0,
+      "DMAnti": 0.925
+    },
+    "per_task_accuracy_strict": {
+      "DelayPro": 0.0,
+      "DelayAnti": 0.0,
+      "MemoryPro": 0.0,
+      "MemoryAnti": 0.0,
+      "DMPro": 0.0,
+      "DMAnti": 0.0
+    },
+    "task_order": [
+      "DelayPro",
+      "DelayAnti",
+      "MemoryPro",
+      "MemoryAnti",
+      "DMPro",
+      "DMAnti"
+    ],
+    "average_accuracy": 0.23083333333333333,
+    "average_accuracy_strict": 0.0
+  },
+  "catastrophic_forgetting": {
+    "DelayPro": 1.0,
+    "DelayAnti": 0.765,
+    "MemoryPro": 0.3870967741935484,
+    "MemoryAnti": 0.7699115044247787,
+    "DMPro": 1.0,
+    "DMAnti": 0.06565656565656561
+  },
+  "learning_speed": {
+    "DelayPro": 9,
+    "DelayAnti": 199,
+    "MemoryPro": 599,
+    "MemoryAnti": 599,
+    "DMPro": 449,
+    "DMAnti": 549
+  },
+  "forward_transfer": {
+    "DelayPro": -1.0,
+    "DelayAnti": 0.235,
+    "MemoryPro": 0.09,
+    "MemoryAnti": -0.010000000000000009,
+    "DMPro": -0.145,
+    "DMAnti": 0.865
+  }
+}
